@@ -1,4 +1,4 @@
-## Welcome to the BroswerPlugin
+## Welcome to the Broswer Plugin
 
 The goal of this project is to design a browser plugin that is able to detect phishing emails in order to enhance the security of users. 
 
