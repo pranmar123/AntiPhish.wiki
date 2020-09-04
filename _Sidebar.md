@@ -7,7 +7,7 @@
     * [Customer Meetings](https://github.com/pranmar123/BroswerPlugin/wiki/Customer-Meetings)
   * [Design](https://github.com/pranmar123/BroswerPlugin/wiki/System-Architecture-Design)
     * [System Architecture](https://github.com/pranmar123/BroswerPlugin/wiki/System-Architecture-Design)
-    * [Investigation] (https://github.com/pranmar123/BroswerPlugin/wiki/Plugin-Investigation)
+    * [Investigation](https://github.com/pranmar123/BroswerPlugin/wiki/Plugin-Investigation)
   * [Tools](https://github.com/pranmar123/BroswerPlugin/wiki/Tools)
 
 
