@@ -1,4 +1,4 @@
-##  Customer Meeting 1 9/8/2020
+##  Customer Meeting 9/8/2020
 ### Customer Feedback/Discussion: 
 * Talked to the client about the browser plugin and high-level idea
 * Client suggested that we do a literature review of phishing detecting machine learning models 
