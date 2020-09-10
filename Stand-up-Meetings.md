@@ -43,10 +43,8 @@
 * Look over client notes
 * Make and submit the semester plan
 
-
 #### What We Will Be Doing (as a team): 
-* Investigate datasets of phishing emails if 
-* Set up an environment and start working on making a test plugin (does not have to be related to our plugin, just make a tutorial one)
+* Set up an coding environment
 * For next meeting: decide on a browser and what type of rule-making decision system we will use.
 * Leaning towards using our own rules. 
 
