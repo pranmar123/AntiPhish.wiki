@@ -35,7 +35,7 @@
 
 
 ### Week 3
-* Participants: Everyone, but Abdul.
+* Participants: Everyone
 * Date: 09/10/2020 
 * Time: 4:45 PM
 
