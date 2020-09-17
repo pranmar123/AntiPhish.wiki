@@ -44,8 +44,24 @@
 * Make and submit the semester plan
 
 #### What We Will Be Doing (as a team): 
-* Set up an coding environment
+* Set up a coding environment
 * For next meeting: decide on a browser and what type of rule-making decision system we will use.
-* Leaning towards using our own rules. 
+* Leaning towards using our own rules.  
 
+
+### Week 4
+* Participants: Everyone
+* Date: 09/17/2020 
+* Time: 5:00 PM
+
+#### Discussion Notes: 
+* Dashon researched into the different browsers and found that the 4 most common browsers are generally the same.
+* Abdul recommended Chrome because of popular developer tools already integrated with Chrome.
+* Alec looked into an API that would work Firefox. 
+* Discussed and confirmed using our own rule-based approach and decided to implement machine learning in the later stages of the project if enough time allows.
+* Firefox enables creating a cross-platform extension for both Firefox and Chrome. 
+* The team decided to go forward with Google Chrome as the browser. 
+
+#### What We Will Be Doing (as a team): 
+* Find tutorials/courses by next week's meeting so that we can decide on one tutorial/class to follow.  
 
