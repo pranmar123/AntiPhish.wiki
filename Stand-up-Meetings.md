@@ -65,3 +65,15 @@
 #### What We Will Be Doing (as a team): 
 * Find tutorials/courses by next week's meeting so that we can decide on one tutorial/class to follow.  
 
+### Week 5
+* Participants: Everyone
+* Date: 09/24/2020 
+* Time: 5:15 PM
+
+#### Discussion Notes: 
+* We decided to focus on Gmail as the first web email client we will support
+* Decided on a tutorial to follow
+
+#### What We Will Be Doing (as a team): 
+* Review: https://github.com/rachhshruti/phishing-detection
+* Do lessons 1-10: https://www.youtube.com/watch?v=8q1_NkDbfzE&list=PLC3y8-rFHvwg2-q6Kvw3Tl_4xhxtIaNlY
