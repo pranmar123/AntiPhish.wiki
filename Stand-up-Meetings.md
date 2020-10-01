@@ -77,3 +77,17 @@
 #### What We Will Be Doing (as a team): 
 * Review: https://github.com/rachhshruti/phishing-detection
 * Do lessons 1-10: https://www.youtube.com/watch?v=8q1_NkDbfzE&list=PLC3y8-rFHvwg2-q6Kvw3Tl_4xhxtIaNlY
+
+### Week 6
+* Participants: Everyone
+* Date: 10/01/2020 
+* Time: 5:15 PM
+
+#### Discussion Notes: 
+* Assigned lectures 11-20 for next week
+* Dashon asked if he could work ahead and make a tutorial plugin, which is totally okay and encouraged. The tutorials we are assigning are just to keep track of the team's progress. The team is encouraged to do more than that if they have the time. 
+
+#### What We Will Be Doing (as a team): 
+* Go over lectures 11-20 by next meeting
+* **Be prepared to show the progress of work next meeting**
+* Discuss design ideas/UI notes next meeting. 
