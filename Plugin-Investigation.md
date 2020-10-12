@@ -2,5 +2,4 @@
 
 * Investigate: https://github.com/rachhshruti/phishing-detection 
 * Investigate: https://medium.com/datadriveninvestor/smartmails-internship-project-documentation-d49e71ef32d7
-
-
+* Tutorial by google: https://developer.chrome.com/extensions/overview
