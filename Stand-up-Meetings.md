@@ -91,3 +91,17 @@
 * Go over lectures 11-20 by next meeting
 * **Be prepared to show the progress of work next meeting**
 * Discuss design ideas/UI notes next meeting. 
+
+### Week 7
+* Participants: Everyone
+* Date: 10/12/2020 
+* Time: 5:05 PM
+
+#### Discussion Notes: 
+* Discussed plugin name and UI colors. 
+
+
+#### What We Will Be Doing (as a team): 
+
+* **Be prepared to show the progress of work next meeting**
+* Discuss design ideas/UI notes next meeting. 
