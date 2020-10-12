@@ -8,6 +8,7 @@
   * [Design](https://github.com/pranmar123/BroswerPlugin/wiki/System-Architecture-Design)
     * [System Architecture](https://github.com/pranmar123/BroswerPlugin/wiki/System-Architecture-Design)
     * [Investigation](https://github.com/pranmar123/BroswerPlugin/wiki/Plugin-Investigation)
+    * [Name & Logo Design](https://github.com/pranmar123/AntiSpam/wiki/Name-&-Logo-Design)
   * [Tools](https://github.com/pranmar123/BroswerPlugin/wiki/Tools)
 
 
