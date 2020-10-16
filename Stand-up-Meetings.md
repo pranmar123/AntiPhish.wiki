@@ -116,6 +116,7 @@
 * Decided on the 3rd logo on the proposed logo screen. 
 * Decided on: AntiPhish as the name of the plugin. 
 * Abdul proposed an idea to have a meeting in person. 
+* Dashon has finished the tutorial and already made a plugin idea. 
 
 #### What We Will Be Doing (as a team): 
 
