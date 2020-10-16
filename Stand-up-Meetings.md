@@ -114,6 +114,7 @@
 #### Discussion Notes: 
 * Alec proposed: phishyMail to the list of ideas for the browser plugin. 
 * Decided on the 3rd logo on the proposed logo screen. 
+* Decided on: AntiPhish as the name of the plugin. 
 
 #### What We Will Be Doing (as a team): 
 
