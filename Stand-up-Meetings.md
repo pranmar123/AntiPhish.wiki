@@ -119,4 +119,4 @@
 #### What We Will Be Doing (as a team): 
 
 * **Be prepared to show the progress of work next meeting**
-* Discuss design ideas/UI notes next meeting. 
+* Work on a powerpoint and a mockup of what the UI will look like. 
