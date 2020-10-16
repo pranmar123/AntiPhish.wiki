@@ -1,4 +1,4 @@
-# Name ideas
+# Name Ideas
 * The proposed plugin names are SpamShield, AntiSpam, AntiPhish, PhishProtector, and phishyMail.
 
 # Logo Design & UI Colors
