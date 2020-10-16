@@ -115,8 +115,10 @@
 * Alec proposed: phishyMail to the list of ideas for the browser plugin. 
 * Decided on the 3rd logo on the proposed logo screen. 
 * Decided on: AntiPhish as the name of the plugin. 
+* Abdul proposed an idea to have a meeting in person. 
 
 #### What We Will Be Doing (as a team): 
 
 * **Be prepared to show the progress of work next meeting**
-* Work on a powerpoint and a mockup of what the UI will look like. 
+* Work on a PowerPoint and a mockup of what the UI will look like. 
+* 
