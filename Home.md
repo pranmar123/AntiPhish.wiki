@@ -1,5 +1,7 @@
 ## Welcome to AntiPhish 
 
+![AntiPhish logo](https://imgur.com/46tNhN1)
+
 The goal of this project is to design a browser plugin that is able to detect phishing emails in order to enhance the security of users. 
 
 # Team Members
