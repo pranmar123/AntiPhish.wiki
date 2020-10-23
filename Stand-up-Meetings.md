@@ -130,9 +130,10 @@
 * Time: 5:43 PM
 
 #### Discussion Notes: 
-* Made the logo and posted it on the wiki for everyone to access
+* Made the logo and posted it on the wiki for everyone to access.
 * Discuss the client meeting. 
 
 #### What We Will Be Doing (as a team): 
 * Make favicon of the logo
-* Work on an implementation plan together as a team for next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
+* Work on an implementation plan together as a team for the next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
+* Start assigning work and get started on the project. 
