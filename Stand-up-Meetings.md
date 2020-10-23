@@ -114,7 +114,7 @@
 #### Discussion Notes: 
 * Alec proposed: phishyMail to the list of ideas for the browser plugin. 
 * Decided on the 3rd logo on the proposed logo screen. 
-* Decided on: AntiPhish as the name of the plugin. 
+* Decided on AntiPhish as the name of the plugin. 
 * Abdul proposed an idea to have a meeting in person. 
 * Dashon has finished the tutorial and already made a plugin idea. 
 
@@ -122,4 +122,17 @@
 
 * **Be prepared to show the progress of work next meeting**
 * Work on a PowerPoint and a mockup of what the UI will look like. 
-* 
+
+
+### Week 9
+* Participants: Everyone
+* Date: 10/23/2020 
+* Time: 5:43 PM
+
+#### Discussion Notes: 
+* Made the logo and posted it on the wiki for everyone to access
+* Discuss the client meeting. 
+
+#### What We Will Be Doing (as a team): 
+* Make favicon of the logo
+* Work on an implementation plan together as a team for next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
