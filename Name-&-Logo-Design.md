@@ -6,6 +6,5 @@
 * Please review the proposed logo design/UI colors [here.](https://imgur.com/a/sQaNL0R)
 * The chosen logo can be found on the wiki homepage. 
 
-# Favicon
-* The browser plugin icon will look like this
+# The Icon for the Plugin
 ![Icon](https://i.imgur.com/saZRU3R.png)
