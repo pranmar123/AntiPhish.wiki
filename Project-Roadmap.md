@@ -1,3 +1,34 @@
-### WIP
-
-Write deadlines etc here
+### Project Plan for First Semester/Iteration
+- Week of September 7:
+  - Team will be continuing their work on looking into how to make a plugin and thinking about what browser the team should use for the plugin.
+- Week of September 14:
+  - Decide on rule-based or machine learning approach for the plugin
+  - Team member assignment (due by Sept. 17 meeting): make a recommendation of which browser we should go with and why.
+  - Decide on the browser for the plugin
+- Week of September 21:
+  - Project manager check in with Dr. Markham
+  - Start working on a plugin tutorial (pick a tutorial as a team)
+- Week of September 28:
+  - Work on the plugin tutorial
+  - Start working on the logo and work on a design (UI, etc.) for the plugin
+  - Meet with client to update client on decisions regarding rule based and the browser being used.
+    - Gather requirements from the client
+- Week of Oct 5:
+  - Project manager check in with Dr. Markham
+  - Start working on a prototype
+- Week of Oct 12:
+  - Continue work on the design and work on the prototype
+- Week of Oct. 19:
+  - Present the design, UI, and the prototype
+- Week of Oct. 26:
+  - Continue work on the protype and start laying out plans for the implementation stage
+- Week of Nov. 2:
+  - Project manager check in with Dr. Markham
+  - Continue work on the design and implementation plans
+- Week of Nov. 9:
+  - Work on Lessons learned paper
+  - Continue work on the implementation plans
+    - Finalize plan for semester 2 implementation
+- Week of November 16:
+  - Lessons learned paper due and peer evaluations
+  - Work on final presentation
