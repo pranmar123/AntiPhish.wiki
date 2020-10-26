@@ -11,3 +11,8 @@
 * Talked to the client about the browser plugin logo and design ideas
 * Updated the customer on the progress of the design phase 
 * Discussed the fact that the team can email the client at any time to run anything by him. 
+
+##  Customer Meeting 10/23/2020
+### Customer Feedback/Discussion: 
+* Showed the client the logo and talked to the client about the design work on the project.
+* Informed the client about our system
