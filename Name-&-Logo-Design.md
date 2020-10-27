@@ -8,3 +8,6 @@
 
 # The Icon for the Plugin
 ![Icon](https://i.imgur.com/saZRU3R.png)
+
+# Prototype of plugin
+![Prototype](https://i.imgur.com/9pnzbKV.png)
