@@ -137,3 +137,16 @@
 * Make favicon of the logo
 * Work on an implementation plan together as a team for the next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
 * Start assigning work and get started on the project. 
+
+
+### Week 10
+* Participants: Everyone
+* Date: 11/2/2020 
+* Time: 3:28 PM
+
+#### Discussion Notes: 
+* Discuss which boilerplate code to go with for the project based on the ones we found during our investigation. The investigation notes can be found [here.](https://github.com/pranmar123/AntiPhish/wiki/Plugin-Investigation#boilerplate-templates) 
+
+#### What We Will Be Doing (as a team): 
+* Work on an implementation plan together as a team for the next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
+
