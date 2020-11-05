@@ -150,3 +150,16 @@
 #### What We Will Be Doing (as a team): 
 * Work on an implementation plan together as a team for the next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
 
+### Week 11
+* Participants: Everyone
+* Date: 11/5/2020 
+* Time: 5:27 PM
+
+#### Discussion Notes: 
+* We discussed the boilerplate code to go with and we decided on https://github.com/EmailThis/extension-boilerplate
+* We will work on the implementation plan next meeting. 
+
+#### What We Will Be Doing (as a team): 
+* Integrate the boilerplate to our codebase. 
+* Work on an implementation plan together as a team for the next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
+
