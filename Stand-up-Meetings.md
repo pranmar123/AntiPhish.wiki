@@ -163,3 +163,20 @@
 * Integrate the boilerplate to our codebase. 
 * Work on an implementation plan together as a team for the next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
 
+### Week 12
+* Participants: Everyone
+* Date: 11/13/2020 
+* Time: 5:15 PM
+
+#### Discussion Notes: 
+* We discussed the boilerplate code to go with and we decided on https://github.com/EmailThis/extension-boilerplate
+* We will work on the implementation plan next meeting. 
+
+#### What We Will Be Doing (as a team): 
+* Integrate the boilerplate to our codebase. 
+* Work on an implementation plan together as a team for the next meeting. We plan on having the meeting in person somewhere to get to know each other better. 
+* Lessons Learned paper due on Wed 18.
+* Schedule a meeting with the client and prepare slides.
+* Coordinate the meeting to be before Nov. 23rd with Demarcus and make sure all the team members show up and present.
+* Have a meeting the night before so we can go over the slides.
+
