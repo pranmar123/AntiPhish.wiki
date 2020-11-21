@@ -1,4 +1,4 @@
-## Project Plan for First Semester/Iteration
+## Project Plan for First Semester
 - Week of September 7:
   - Team will be continuing their work on looking into how to make a plugin and thinking about what browser the team should use for the plugin.
 - Week of September 14:
