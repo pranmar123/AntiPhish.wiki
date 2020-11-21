@@ -191,7 +191,7 @@
 
 #### What We Will Be Doing (as a team): 
 * Integrate the boilerplate to our codebase and integrate the gmail API into the boilerplate
-* Work on the powerpoint slides
+* Work on the PowerPoint slides
 
 
 
