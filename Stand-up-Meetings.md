@@ -180,3 +180,17 @@
 * Coordinate the meeting to be before Nov. 23rd with Demarcus and make sure all the team members show up and present.
 * Have a meeting the night before so we can go over the slides.
 
+
+### Week 13
+* Participants: Everyone
+* Date: 11/21/2020 
+* Time: 4:07 PM
+
+#### Discussion Notes: 
+* Worked on the PowerPoint for the client meeting at 10 AM. 
+
+#### What We Will Be Doing (as a team): 
+* Integrate the boilerplate to our codebase and integrate the gmail API into the boilerplate
+
+
+
