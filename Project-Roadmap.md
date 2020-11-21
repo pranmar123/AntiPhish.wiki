@@ -1,4 +1,4 @@
-### Project Plan for First Semester/Iteration
+## Project Plan for First Semester/Iteration
 - Week of September 7:
   - Team will be continuing their work on looking into how to make a plugin and thinking about what browser the team should use for the plugin.
 - Week of September 14:
@@ -32,3 +32,27 @@
 - Week of November 16:
   - Lessons learned paper due and peer evaluations
   - Work on final presentation
+
+## Project Plan for Second Semester
+- Note: Each iteration is 2 weeks long
+- First Iteration
+  - Onboard new team members
+  - Begin researching and each member work on rules that they think should be used in our system
+  - If gmail.js API isn&#39;t implemented already, integrate it into our codebase
+  - Start looking into the API&#39;s documentation to find the useful calls.
+  - Finalize the rules and document the rules chosen and the weight of each of the rules
+- Second Iteration
+  - Start with the backend. Create and test javascript code that will implement the rule-based filter.
+    - Use the gmail.js filter to extract the gmail text
+  - Begin the front-end and model/improve based on prototype in wiki
+    - Leave the percentage static for now until we connect the back-end with the front-end
+  - Find a test dataset that we can use to test
+- Third Iteration
+  - Continue backend and frontend work
+  - Decide on manual testing of the plugin using the database or automated testing
+- Fourth Iteration
+  - Connect the backend with the front end and test the extension
+  - Improve the accuracy of the extension by testing the weights
+- Fifth Iteration
+  - Work on getting the plugin into the extension store IF time permits.
+  - Finalize and submit the project
