@@ -193,5 +193,17 @@
 * Integrate the boilerplate to our codebase and integrate the gmail API into the boilerplate
 * Work on the PowerPoint slides
 
+## Semester 2
 
+### Week 1
+* Participants: Everyone
+* Date: 1/14/2021
+* Time: 6:09 PM
+
+#### Discussion Notes: 
+* Talked about https://github.com/pranmar123/AntiPhish/issues/3 and decided to use the Gmail API.
+* Decided on weekly meeting date and time: Friday @ 5 PM.
+
+#### What We Will Be Doing (as a team): 
+* Figure out whether what boilerplate code we want to use: https://github.com/EmailThis/extension-boilerplate, https://github.com/duo-labs/chrome-extension-boilerplate, or https://extensionizr.com/!#{%22modules%22:[%22hidden-mode%22,%22with-bg%22,%22with-persistent-bg%22,%22no-options%22,%22no-override%22],%22boolean_perms%22:[],%22match_ptrns%22:[]} . 
 
