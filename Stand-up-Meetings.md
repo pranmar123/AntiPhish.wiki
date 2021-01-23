@@ -207,3 +207,20 @@
 #### What We Will Be Doing (as a team): 
 * Figure out whether what boilerplate code we want to use: https://github.com/EmailThis/extension-boilerplate, https://github.com/duo-labs/chrome-extension-boilerplate, or https://extensionizr.com/!#{%22modules%22:[%22hidden-mode%22,%22with-bg%22,%22with-persistent-bg%22,%22no-options%22,%22no-override%22],%22boolean_perms%22:[],%22match_ptrns%22:[]} . 
 
+
+### Week 2
+* Participants: Everyone
+* Date: 1/22/2021
+* Time: 6:09 PM
+
+#### Discussion Notes: 
+* Decided to go with: https://extensionizr.com/!#{%22modules%22:[%22hidden-mode%22,%22with-bg%22,%22with-persistent-bg%22,%22no-options%22,%22no-override%22],%22boolean_perms%22:[],%22match_ptrns%22:[]} . 
+* We decided to go with the approach of extracting text, send
+* Explore the possibility of using an external API instead of creating our own script. We should be able to send URLS to this API and it tells us if its a scam or not
+* We need to figure out how to analyze the text and grade it (Dashon believes this can be done in Javascript)
+* We need to figure out an API for images that will return the text in the image and then pipe it into the text analyzation 
+
+
+#### What We Will Be Doing (as a team): 
+* Pranay will be creating investigation issues and assigning them to team members
+
