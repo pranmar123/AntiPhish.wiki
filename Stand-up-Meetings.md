@@ -224,3 +224,17 @@
 #### What We Will Be Doing (as a team): 
 * Pranay will be creating investigation issues and assigning them to team members
 
+### Week 3
+* Participants: Terryuante, Pranay, Dashon
+* Date: 1/29/2021
+* Time: 5:54 PM
+
+#### Discussion Notes: 
+* Onboarded Terry and gave him a high-level explanation of the project
+* Dashon implemented the boilerplate code 
+* Alex researched some phishing email delivery methods (see issue #8)
+
+
+#### What We Will Be Doing (as a team): 
+* Pranay needs to email the client with a calendar and set up dates for client meetings and presentations
+* Make sure to do journal for week 3
