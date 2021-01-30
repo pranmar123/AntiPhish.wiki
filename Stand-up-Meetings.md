@@ -238,3 +238,4 @@
 #### What We Will Be Doing (as a team): 
 * Pranay needs to email the client with a calendar and set up dates for client meetings and presentations
 * Make sure to do journal for week 3
+* Terry will watch the tutorial video that the team followed last semester.
