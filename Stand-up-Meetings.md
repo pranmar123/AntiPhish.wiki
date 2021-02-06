@@ -239,3 +239,15 @@
 * Pranay needs to email the client with a calendar and set up dates for client meetings and presentations
 * Make sure to do journal for week 3
 * Terry will watch the tutorial video that the team followed last semester.
+
+
+### Week 4
+* Participants: Everyone
+* Date: 2/5/2021
+* Time: 6:00 PM
+
+#### Discussion Notes: 
+* Assigned implementation tasks for each member
+
+#### What we will be doing (as a team):
+* Working on the implementation stage of the plugin
