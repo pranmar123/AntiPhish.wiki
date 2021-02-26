@@ -251,3 +251,22 @@
 
 #### What we will be doing (as a team):
 * Working on the implementation stage of the plugin
+
+
+
+### Week 5
+* Participants: Everyone
+* Date: 2/26/2021
+* Time: 6:00 PM
+
+#### Discussion Notes: 
+* Talked about client meeting discussions
+* Decided that we will make our script in Javascript so that way the plugin doesn't have to rely on external things (like the python script)
+
+
+#### What we will be doing (as a team):
+* Abdul will continue working on the rules and weights
+* Alec needs to research the similar plugin
+* Dashon will integrate the javascript algortihm file in our project 
+* Terry will be fixing up the UI and making it look sleeker
+* Pranay will create documentation for the Gmail API and review Dashons PR. 
