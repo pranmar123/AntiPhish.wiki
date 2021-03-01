@@ -13,3 +13,14 @@
 * https://github.com/chibat/chrome-extension-typescript-starter
 * https://github.com/mahemoff/chrome-boilerplate
 * https://github.com/jhen0409/react-chrome-extension-boilerplate
+
+## Gmail API Useful Calls
+* gmail.dom**.header()**
+* gmail.dom**.email_contents()**
+* gmail.dom**.email_body()**
+* gmail.dom**.inbox_content()**
+* gmail.dom**.email_subject()**
+* gmail.get.user_email()
+* get.current_page()
+* get.email_subject()
+* get.unread_emails() 
