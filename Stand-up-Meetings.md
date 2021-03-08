@@ -270,3 +270,15 @@
 * Dashon will integrate the javascript algortihm file in our project 
 * Terry will be fixing up the UI and making it look sleeker
 * Pranay will create documentation for the Gmail API and review Dashons PR. 
+
+### Week 6
+* Participants: Everyone
+* Date: 3/7/2021
+* Time: 6:05 PM
+
+#### Discussion Notes: 
+* Alec looke
+
+
+
+#### What we will be doing (as a team):
