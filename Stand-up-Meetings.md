@@ -294,3 +294,4 @@
 #### What we will be doing (as a team):
 * Dashon will add features to the algorithm that will let you extract contents.
 * Terry will make a pull request to merge the UI changes.
+* The tasks that are left: 1. once you get the content, give it phish score. 2. connect the backend to frontend. 
