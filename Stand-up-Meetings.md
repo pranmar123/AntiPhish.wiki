@@ -277,8 +277,20 @@
 * Time: 6:05 PM
 
 #### Discussion Notes: 
-* Alec looke
-
-
+* Alec looked worked on getting the email subject
+* Dashon finished getting the body
 
 #### What we will be doing (as a team):
+* Continue working on the algorithm
+
+### Week 7
+* Participants: Everyone
+* Date: 3/14/2021
+* Time: 5:05 PM
+
+#### Discussion Notes: 
+* 
+
+#### What we will be doing (as a team):
+* Dashon will add features to the algorithm that will let you extract contents.
+* Terry will make a pull request to merge the UI changes.
