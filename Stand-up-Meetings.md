@@ -295,3 +295,16 @@
 * Dashon will add features to the algorithm that will let you extract contents.
 * Terry will make a pull request to merge the UI changes.
 * The tasks that are left: 1. once you get the content, give it phish score. 2. connect the backend to frontend. 
+
+### Week 8
+* Participants: Everyone
+* Date: 3/29/2021
+* Time: 5:05 PM
+
+#### Discussion Notes: 
+* Discussed how to fix the bug that was happening
+* Abdul proposed a pull request that solves our issue
+
+#### What we will be doing (as a team):
+* Improve Abdul's pull request. 
+* The tasks that are left: 1. once you get the content, give it phish score. 2. connect the backend to frontend. 
