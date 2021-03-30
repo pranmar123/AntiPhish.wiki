@@ -307,4 +307,6 @@
 
 #### What we will be doing (as a team):
 * Improve Abdul's pull request. 
-* The tasks that are left: 1. once you get the content, give it phish score. 2. connect the backend to frontend. 
+* The tasks that are left: 1. once you get the content, give it a phish score. 2. connect the backend to the frontend. 
+* Right now the functionality that we want to support is: reading links and looking for keywords. Let's go ahead and finish these and connect the backend to the frontend. Once that is done, we should look for grammar and improve the algorithm with other features. 
+* The AntiPhish score should be a 100 if it is completely safe and 0 if it is not. 
