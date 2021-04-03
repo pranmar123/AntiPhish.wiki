@@ -311,3 +311,20 @@
 * Right now the functionality that we want to support is: reading links and looking for keywords. Let's go ahead and finish these and connect the backend to the frontend. Once that is done, we should look for grammar and improve the algorithm with other features. 
 * The AntiPhish score should be a 100 if it is completely safe and 0 if it is not. 
 * Dashon will work on looking into a grammar api for our phishing algo. 
+
+
+### Week 9
+* Participants: Everyone
+* Date: 4/3/2021
+* Time: 2:27 PM
+
+#### Discussion Notes: 
+* Grammarly does not have an API for analyzing grammar text but Dashon looked at GrammarBot (https://www.grammarbot.io/). 
+* Worked on the phishing score assignment
+
+#### What we will be doing (as a team):
+* Improve Abdul's pull request. 
+* The tasks that are left: 1. once you get the content, give it a phish score. 2. connect the backend to the frontend. 
+* Right now the functionality that we want to support is: reading links and looking for keywords. Let's go ahead and finish these and connect the backend to the frontend. Once that is done, we should look for grammar and improve the algorithm with other features. 
+* The AntiPhish score should be a 100 if it is completely safe and 0 if it is not. 
+* Dashon will work on looking into a grammar api for our phishing algo. 
